@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proximity Visuals — клиент для Minecraft 1.21.11</title>
+<meta name="description" content="Proximity Visuals для Fabric. Соберите свой HUD, настройте эффекты и следите за плавностью игры. Проект в разработке.">
+<meta name="theme-color" content="#070809"><link rel="icon" href="orbit.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="orbit.svg" width="38" height="38" alt="">Proximity</a>
+<nav><a href="#overview">Обзор</a><a href="#features">Возможности</a><a href="#faq">Вопросы</a></nav>
+<a class="version" href="#faq">Fabric &nbsp; / &nbsp; 1.21.11</a>
+</div></header>
+<main>
+<section class="hero wrap" id="overview">
+<div class="copy">
+<div class="eyebrow"><i></i> MINECRAFT JAVA EDITION</div>
+<h1>Proximity<br><em>Visuals</em></h1>
+<p>Клиент для Minecraft с настраиваемым интерфейсом, визуальными эффектами и инструментами для стабильного FPS.</p>
+<div class="actions"><button disabled aria-describedby="state">Скоро...</button><span id="state">Проект в разработке</span></div>
+</div>
+<div class="art" aria-hidden="true"><canvas></canvas></div>
+<a class="down" href="#features"><span>↓</span> Смотреть интерфейс</a>
+</section>
+<section class="wrap gallery" id="features">
+<div class="line"><div><div class="eyebrow">01 &nbsp; / &nbsp; ВОЗМОЖНОСТИ</div><h2>Внутри клиента</h2></div>
+<div class="tabs" role="group" aria-label="Снимки интерфейса">
+<button aria-pressed="true">ClickGUI</button><button aria-pressed="false">HUD</button><button aria-pressed="false">Бинды</button><button aria-pressed="false">FPS Boost</button></div></div>
+<div class="frame"><button id="enlarge" aria-label="Развернуть снимок"><img id="shot" src="assets/page-visuals.png" alt="Каталог визуальных модулей" width="1440" height="900"><span>↗</span></button></div>
+<div class="caption"><div aria-live="polite"><h3 id="name">Визуальные модули</h3><p id="desc">Откройте меню правым Shift. Найдите эффект через Ctrl+F, выберите цвет и добавьте модуль в избранное.</p></div><div class="steps"><button aria-label="Предыдущий снимок">←</button><button aria-label="Следующий снимок">→</button></div></div>
+</section>
+<section class="wrap faq" id="faq"><div><div class="eyebrow">02 &nbsp; / &nbsp; ВОПРОСЫ</div><h2>До релиза</h2></div>
+<div class="questions">
+<details open><summary>Когда можно будет скачать клиент?</summary><p>Proximity Visuals в разработке. Дату релиза пока не объявляли. После выхода здесь появится кнопка скачивания.</p></details>
+<details><summary>Какая версия Minecraft нужна?</summary><p>Клиент рассчитан на Minecraft Java Edition 1.21.11. Для запуска понадобятся Java 21, Fabric Loader и Fabric API.</p></details>
+<details><summary>Что можно настроить?</summary><p>Положение и размер элементов HUD, внешний вид рук и прицела, частицы, освещение, подсветку игроков и клавиши управления. Для разных режимов игры можно сохранить отдельные профили.</p></details>
+<details><summary>Как работает FPS Boost?</summary><p>Модуль регулирует дальность прорисовки, эффекты и фоновые задачи. Встроенный замер показывает средний FPS, 1% low и время кадра. Результат зависит от компьютера и игровой сцены.</p></details>
+<details><summary>Можно ли играть на серверах?</summary><p>Проверьте правила конкретного сервера. Некоторые функции, включая ESP и помощь в прицеливании, могут быть запрещены.</p></details>
+</div></section>
+</main><footer class="wrap"><a class="brand" href="#top"><img src="orbit.svg" width="30" height="30" alt="">Proximity</a><small>Независимый проект. Не связан с Mojang или Microsoft.</small><a href="#top">Наверх ↑</a></footer>
+<dialog aria-label="Снимок интерфейса"><button aria-label="Закрыть">×</button><img alt=""></dialog>
+</body></html>
