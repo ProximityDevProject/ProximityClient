@@ -3,30 +3,54 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proximity Visuals — клиент для Minecraft 1.21.11</title>
 <meta name="description" content="Proximity Visuals для Fabric. Соберите свой HUD, настройте эффекты и следите за плавностью игры. Проект в разработке.">
-<meta name="theme-color" content="#070809"><link rel="icon" href="orbit.svg"><link rel="preload" href="assets/eclipse.png" as="image"><link rel="stylesheet" href="style.css?v=3"><script defer src="app.js?v=3"></script>
+<meta name="theme-color" content="#070809"><link rel="icon" href="orbit.svg"><link rel="preload" href="assets/eclipse.png" as="image"><link rel="stylesheet" href="style.css?v=4"><script defer src="app.js?v=4"></script>
 </head><body id="top">
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="orbit.svg" width="38" height="38" alt="">Proximity</a>
-<nav><a href="#overview">Обзор</a><a href="#features">Возможности</a><a href="#faq">Вопросы</a></nav>
+<nav><a href="#studio">Демо ESP</a><a href="#features">Интерфейс</a><a href="#faq">Вопросы</a></nav>
 <a class="version" href="#faq">Fabric &nbsp; / &nbsp; 1.21.11</a>
 </div></header>
 <main>
 <section class="hero" id="overview">
 <div class="copy wrap">
-<div class="eyebrow"><i></i> MINECRAFT JAVA EDITION</div>
+<div class="eyebrow">MINECRAFT JAVA EDITION</div>
 <h1>Proximity<br><em>Visuals</em></h1>
-<p>Настройте мир, движения и интерфейс Minecraft под себя. Сохраните отдельный профиль для дуэлей, стройки и выживания.</p>
+<p>Соберите свой интерфейс Minecraft. Меняйте свет, настраивайте прицел и сохраняйте отдельные профили для дуэлей и выживания.</p>
 <div class="actions"><button disabled aria-describedby="state">Скоро...</button><span id="state">Проект в разработке</span></div>
 </div>
 <div class="art" aria-hidden="true"><canvas></canvas></div>
-<div class="rail"><a class="down" href="#features"><span>↓</span> Смотреть интерфейс</a><span>01 &nbsp; / &nbsp; Orbital eclipse</span></div>
+<div class="rail"><a class="down" href="#studio"><span>↓</span> Попробовать ESP</a><a class="down" href="#features">Снимки из игры <span>↘</span></a></div>
+</section>
+<section class="wrap studio" id="studio" aria-labelledby="studio-title">
+<div class="panel">
+<div class="eyebrow">Интерактивное демо</div>
+<h2 id="studio-title">Подсветка <br>игроков</h2>
+<p>Сравните три варианта ESP на одной цели. В игре у обычных игроков и невидимок свои настройки.</p>
+<form id="demo">
+<fieldset><legend>Вид рамки</legend>
+<label><input type="radio" name="box" value="corners" checked><span>Уголки</span></label>
+<label><input type="radio" name="box" value="frame"><span>Рамка</span></label>
+<label><input type="radio" name="box" value="none"><span>Метка</span></label>
+</fieldset>
+<label class="value" for="range">Дистанция <output id="meters" for="range">12 м</output></label>
+<input type="range" id="range" min="3" max="48" value="12">
+<label class="value" for="health">Здоровье <output id="points" for="health">14 HP</output></label>
+<input type="range" id="health" min="1" max="20" value="14">
+<div class="tools"><label><input id="ghost" type="checkbox"> Невидимый игрок</label><button type="reset">Сбросить</button></div>
+</form></div>
+<div class="scene" aria-hidden="true" data-box="corners">
+<div class="reticle"><i></i><i></i><i></i><i></i></div>
+<div class="doll"><div class="tag"><img src="orbit.svg" width="16" height="16" alt="">Nova <span id="readout">12 м</span><b>♥ 14</b></div>
+<div class="model"><div class="mask"></div><div class="torso"><img alt="" src="orbit.svg"></div><i></i><i></i><i></i><i></i></div>
+<div class="brackets"></div></div>
+<div class="base"></div><small>ESP　 /　 PEARL</small></div>
 </section>
 <section class="wrap gallery" id="features">
 <div class="line"><div><div class="eyebrow">Снимки из игры</div><h2>Интерфейс</h2></div>
 <div class="tabs" role="group" aria-label="Снимки интерфейса">
-<button aria-pressed="true">ClickGUI</button><button aria-pressed="false">HUD</button><button aria-pressed="false">Бинды</button><button aria-pressed="false">PvE</button><button aria-pressed="false">События</button><button aria-pressed="false">FPS Boost</button></div></div>
+<button aria-pressed="true">ClickGUI</button><button aria-pressed="false">HUD</button><button aria-pressed="false">Бинды</button><button aria-pressed="false">Pinger</button><button aria-pressed="false">ESP</button><button aria-pressed="false">События</button><button aria-pressed="false">FPS Boost</button></div></div>
 <div class="frame"><button id="enlarge" aria-label="Развернуть снимок"><img id="shot" src="assets/page-visuals.png" alt="Каталог визуальных модулей" width="1440" height="900"><span>↗</span></button></div>
-<div class="caption"><div aria-live="polite"><h3 id="name">Визуальные модули</h3><p id="desc">Откройте меню правым Shift. Найдите эффект через Ctrl+F, выберите цвет и добавьте модуль в избранное.</p></div><div class="steps"><button aria-label="Предыдущий снимок">←</button><button aria-label="Следующий снимок">→</button></div></div>
+<div class="caption"><div aria-live="polite"><h3 id="name">Визуальные модули</h3><p id="desc">Откройте меню правым Shift. Найдите эффект через Ctrl+F, выберите цвет и добавьте модуль в избранное.</p></div><div class="steps"><span id="page">01 / 07</span><button aria-label="Предыдущий снимок">←</button><button aria-label="Следующий снимок">→</button></div></div>
 </section>
 <section class="wrap faq" id="faq"><div><div class="eyebrow">Вопросы и ответы</div><h2>До релиза</h2></div>
 <div class="questions">
@@ -34,6 +58,7 @@
 <details><summary>Какая версия Minecraft нужна?</summary><p>Клиент рассчитан на Minecraft Java Edition 1.21.11. Для запуска понадобятся Java 21, Fabric Loader и Fabric API.</p></details>
 <details><summary>Что можно настроить?</summary><p>Положение и размер элементов HUD, внешний вид рук и прицела, частицы, освещение, подсветку игроков и клавиши управления. Для разных режимов игры можно сохранить отдельные профили.</p></details>
 <details><summary>Как работает FPS Boost?</summary><p>Модуль регулирует дальность прорисовки, эффекты и фоновые задачи. Встроенный замер показывает средний FPS, 1% low и время кадра. Результат зависит от компьютера и игровой сцены.</p></details>
+<details><summary>Где хранятся данные обучения?</summary><p>Модель помощи в прицеливании и триггера сохраняется на компьютере. После пяти подтверждённых ручных побед можно включить помощь при удержании кнопки. Модель можно сбросить в настройках.</p></details>
 <details><summary>Можно ли играть на серверах?</summary><p>Проверьте правила конкретного сервера. Некоторые функции, включая ESP и помощь в прицеливании, могут быть запрещены.</p></details>
 </div></section>
 </main><footer class="wrap"><a class="brand" href="#top"><img src="orbit.svg" width="30" height="30" alt="">Proximity</a><small>Независимый проект. Не связан с Mojang или Microsoft.</small><a href="#top">Наверх ↑</a></footer>
